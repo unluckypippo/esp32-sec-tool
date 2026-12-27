@@ -1,3 +1,3 @@
 idf_component_register(SRCS "main.c"
                     INCLUDE_DIRS "."
-                    REQUIRES sniffer detector test webService common)
+                    REQUIRES common sniffer detector test webService )

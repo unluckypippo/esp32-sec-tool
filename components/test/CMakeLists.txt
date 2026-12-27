@@ -1,3 +1,3 @@
 idf_component_register(SRCS "test.c"
-                    INCLUDE_DIRS "../common/includes"
+                    INCLUDE_DIRS "."
                     REQUIRES common esp_wifi)
